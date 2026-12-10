@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Event Registration | Tech Innovators Club</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="register">
+<header><nav>
+  <a class="logo" href="index.html">💜 Tech Club</a>
+  <button id="menuBtn" aria-label="Menu">☰</button>
+  <ul id="menu"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="news.html">News</a></li><li><a href="events.html">Events</a></li><li><a href="event-details.html">Event Details</a></li><li><a href="members.html">Members</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="register.html" class=active>Register</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li></ul>
+</nav></header>
+<section class="hero"><h1>Event Registration</h1><p>Reserve your seat</p></section>
+<main>
+<form novalidate><div><label for="name">Full name</label><input id="name" type="text" required><div class="error"></div></div><div><label for="mail">Email</label><input id="mail" type="email" required><div class="error"></div></div><div><label for="phone">Phone</label><input id="phone" type="tel" required><div class="error"></div></div><label for="event">Event</label><select id="event"></select><br><br><button class="btn">Register</button><div class="success" id="ok">✅ Registration successful! See you at the event.</div></form>
+</main>
+<footer>© 2026 Tech Innovators Club – Borg El Arab Technological University</footer>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
